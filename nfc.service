@@ -1,0 +1,10 @@
+[Unit]
+Description=NFC Tag Reader Service
+After=network-online.target
+
+[Service]
+ExecStart=/bin/nfc
+Restart=Always
+
+[Install]
+WantedBy=multi-user.target
